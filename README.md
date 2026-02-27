@@ -1,5 +1,7 @@
 # AI Flight Search Tracker
 
+🔗 **[Live Demo](https://flight-delta-liart.vercel.app)**
+
 A React-based web application designed to help users specify, record, and compare flight search results leveraging an AI assistant (like ChatGPT, Claude, etc.).
 
 ## 🚀 Features
